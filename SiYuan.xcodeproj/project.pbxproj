@@ -1,0 +1,1023 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2E40EFD62F043CDE0016BCFE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFD52F043CDE0016BCFE /* AppDelegate.swift */; };
+		2E40EFD82F043CDE0016BCFE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFD72F043CDE0016BCFE /* SceneDelegate.swift */; };
+		2E40EFDB2F043CDE0016BCFE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFD92F043CDE0016BCFE /* LaunchScreen.storyboard */; };
+		2E40EFDE2F043CDE0016BCFE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFDC2F043CDE0016BCFE /* Main.storyboard */; };
+		2E40EFE72F043CDE0016BCFE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFE62F043CDE0016BCFE /* AppDelegate.swift */; };
+		2E40EFEA2F043CDE0016BCFE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFE82F043CDE0016BCFE /* Main.storyboard */; };
+		2E40EFF12F043CDE0016BCFE /* SiYuan Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2E40EFF02F043CDE0016BCFE /* SiYuan Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2E40EFFB2F043CDE0016BCFE /* SiYuan Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2E40EFFA2F043CDE0016BCFE /* SiYuan Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2E40F0002F043CDE0016BCFE /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC52F043CDE0016BCFE /* Main.html */; };
+		2E40F0012F043CDE0016BCFE /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC52F043CDE0016BCFE /* Main.html */; };
+		2E40F0022F043CDE0016BCFE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC72F043CDE0016BCFE /* Icon.png */; };
+		2E40F0032F043CDE0016BCFE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC72F043CDE0016BCFE /* Icon.png */; };
+		2E40F0042F043CDE0016BCFE /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC82F043CDE0016BCFE /* Style.css */; };
+		2E40F0052F043CDE0016BCFE /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC82F043CDE0016BCFE /* Style.css */; };
+		2E40F0062F043CDE0016BCFE /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC92F043CDE0016BCFE /* Script.js */; };
+		2E40F0072F043CDE0016BCFE /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFC92F043CDE0016BCFE /* Script.js */; };
+		2E40F0082F043CDE0016BCFE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFCA2F043CDE0016BCFE /* ViewController.swift */; };
+		2E40F0092F043CDE0016BCFE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFCA2F043CDE0016BCFE /* ViewController.swift */; };
+		2E40F00A2F043CDE0016BCFE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFCB2F043CDE0016BCFE /* Assets.xcassets */; };
+		2E40F00B2F043CDE0016BCFE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2E40EFCB2F043CDE0016BCFE /* Assets.xcassets */; };
+		2E40F00C2F043CDE0016BCFE /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFCD2F043CDE0016BCFE /* SafariWebExtensionHandler.swift */; };
+		2E40F00D2F043CDE0016BCFE /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E40EFCD2F043CDE0016BCFE /* SafariWebExtensionHandler.swift */; };
+		2E40F02A2F043CDF0016BCFE /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F01F2F043CDF0016BCFE /* icon.png */; };
+		2E40F02B2F043CDF0016BCFE /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0202F043CDF0016BCFE /* popup.js */; };
+		2E40F02C2F043CDF0016BCFE /* README_zh_CN.md in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0212F043CDF0016BCFE /* README_zh_CN.md */; };
+		2E40F02D2F043CDF0016BCFE /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0222F043CDF0016BCFE /* LICENSE */; };
+		2E40F02E2F043CDF0016BCFE /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0232F043CDF0016BCFE /* background.js */; };
+		2E40F02F2F043CDF0016BCFE /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0242F043CDF0016BCFE /* README.md */; };
+		2E40F0302F043CDF0016BCFE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0252F043CDF0016BCFE /* manifest.json */; };
+		2E40F0312F043CDF0016BCFE /* lib in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0262F043CDF0016BCFE /* lib */; };
+		2E40F0322F043CDF0016BCFE /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0272F043CDF0016BCFE /* options.html */; };
+		2E40F0332F043CDF0016BCFE /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0282F043CDF0016BCFE /* _locales */; };
+		2E40F0342F043CDF0016BCFE /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0292F043CDF0016BCFE /* content.js */; };
+		2E40F0352F043CDF0016BCFE /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F01F2F043CDF0016BCFE /* icon.png */; };
+		2E40F0362F043CDF0016BCFE /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0202F043CDF0016BCFE /* popup.js */; };
+		2E40F0372F043CDF0016BCFE /* README_zh_CN.md in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0212F043CDF0016BCFE /* README_zh_CN.md */; };
+		2E40F0382F043CDF0016BCFE /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0222F043CDF0016BCFE /* LICENSE */; };
+		2E40F0392F043CDF0016BCFE /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0232F043CDF0016BCFE /* background.js */; };
+		2E40F03A2F043CDF0016BCFE /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0242F043CDF0016BCFE /* README.md */; };
+		2E40F03B2F043CDF0016BCFE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0252F043CDF0016BCFE /* manifest.json */; };
+		2E40F03C2F043CDF0016BCFE /* lib in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0262F043CDF0016BCFE /* lib */; };
+		2E40F03D2F043CDF0016BCFE /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0272F043CDF0016BCFE /* options.html */; };
+		2E40F03E2F043CDF0016BCFE /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0282F043CDF0016BCFE /* _locales */; };
+		2E40F03F2F043CDF0016BCFE /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 2E40F0292F043CDF0016BCFE /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2E40EFF22F043CDE0016BCFE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E40EFBF2F043CDE0016BCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E40EFEF2F043CDE0016BCFE;
+			remoteInfo = "SiYuan Extension (iOS)";
+		};
+		2E40EFFC2F043CDE0016BCFE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E40EFBF2F043CDE0016BCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E40EFF92F043CDE0016BCFE;
+			remoteInfo = "SiYuan Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2E40F0132F043CDE0016BCFE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2E40EFF12F043CDE0016BCFE /* SiYuan Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40F01A2F043CDE0016BCFE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2E40EFFB2F043CDE0016BCFE /* SiYuan Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2E40EFC62F043CDE0016BCFE /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		2E40EFC72F043CDE0016BCFE /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		2E40EFC82F043CDE0016BCFE /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		2E40EFC92F043CDE0016BCFE /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		2E40EFCA2F043CDE0016BCFE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		2E40EFCB2F043CDE0016BCFE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2E40EFCD2F043CDE0016BCFE /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		2E40EFD22F043CDE0016BCFE /* SiYuan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiYuan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E40EFD52F043CDE0016BCFE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2E40EFD72F043CDE0016BCFE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		2E40EFDA2F043CDE0016BCFE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2E40EFDD2F043CDE0016BCFE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2E40EFDF2F043CDE0016BCFE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2E40EFE42F043CDE0016BCFE /* SiYuan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiYuan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E40EFE62F043CDE0016BCFE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2E40EFE92F043CDE0016BCFE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2E40EFEB2F043CDE0016BCFE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2E40EFF02F043CDE0016BCFE /* SiYuan Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SiYuan Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E40EFF52F043CDE0016BCFE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2E40EFFA2F043CDE0016BCFE /* SiYuan Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SiYuan Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E40EFFF2F043CDE0016BCFE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2E40F01F2F043CDF0016BCFE /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = icon.png; path = "../../siyuan-chrome/icon.png"; sourceTree = "<group>"; };
+		2E40F0202F043CDF0016BCFE /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = "../../siyuan-chrome/popup.js"; sourceTree = "<group>"; };
+		2E40F0212F043CDF0016BCFE /* README_zh_CN.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README_zh_CN.md; path = "../../siyuan-chrome/README_zh_CN.md"; sourceTree = "<group>"; };
+		2E40F0222F043CDF0016BCFE /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = "../../siyuan-chrome/LICENSE"; sourceTree = "<group>"; };
+		2E40F0232F043CDF0016BCFE /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = "../../siyuan-chrome/background.js"; sourceTree = "<group>"; };
+		2E40F0242F043CDF0016BCFE /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = "../../siyuan-chrome/README.md"; sourceTree = "<group>"; };
+		2E40F0252F043CDF0016BCFE /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../siyuan-chrome/manifest.json"; sourceTree = "<group>"; };
+		2E40F0262F043CDF0016BCFE /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = "../../siyuan-chrome/lib"; sourceTree = "<group>"; };
+		2E40F0272F043CDF0016BCFE /* options.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = options.html; path = "../../siyuan-chrome/options.html"; sourceTree = "<group>"; };
+		2E40F0282F043CDF0016BCFE /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = "../../siyuan-chrome/_locales"; sourceTree = "<group>"; };
+		2E40F0292F043CDF0016BCFE /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = "../../siyuan-chrome/content.js"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2E40EFCF2F043CDE0016BCFE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFE12F043CDE0016BCFE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFED2F043CDE0016BCFE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFF72F043CDE0016BCFE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2E40EFBE2F043CDE0016BCFE = {
+			isa = PBXGroup;
+			children = (
+				2E40EFC32F043CDE0016BCFE /* Shared (App) */,
+				2E40EFCC2F043CDE0016BCFE /* Shared (Extension) */,
+				2E40EFD42F043CDE0016BCFE /* iOS (App) */,
+				2E40EFE52F043CDE0016BCFE /* macOS (App) */,
+				2E40EFF42F043CDE0016BCFE /* iOS (Extension) */,
+				2E40EFFE2F043CDE0016BCFE /* macOS (Extension) */,
+				2E40EFD32F043CDE0016BCFE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2E40EFC32F043CDE0016BCFE /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFCA2F043CDE0016BCFE /* ViewController.swift */,
+				2E40EFCB2F043CDE0016BCFE /* Assets.xcassets */,
+				2E40EFC42F043CDE0016BCFE /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		2E40EFC42F043CDE0016BCFE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFC52F043CDE0016BCFE /* Main.html */,
+				2E40EFC72F043CDE0016BCFE /* Icon.png */,
+				2E40EFC82F043CDE0016BCFE /* Style.css */,
+				2E40EFC92F043CDE0016BCFE /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2E40EFCC2F043CDE0016BCFE /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40F01E2F043CDF0016BCFE /* Resources */,
+				2E40EFCD2F043CDE0016BCFE /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		2E40EFD32F043CDE0016BCFE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFD22F043CDE0016BCFE /* SiYuan.app */,
+				2E40EFE42F043CDE0016BCFE /* SiYuan.app */,
+				2E40EFF02F043CDE0016BCFE /* SiYuan Extension.appex */,
+				2E40EFFA2F043CDE0016BCFE /* SiYuan Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E40EFD42F043CDE0016BCFE /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFD52F043CDE0016BCFE /* AppDelegate.swift */,
+				2E40EFD72F043CDE0016BCFE /* SceneDelegate.swift */,
+				2E40EFD92F043CDE0016BCFE /* LaunchScreen.storyboard */,
+				2E40EFDC2F043CDE0016BCFE /* Main.storyboard */,
+				2E40EFDF2F043CDE0016BCFE /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		2E40EFE52F043CDE0016BCFE /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFE62F043CDE0016BCFE /* AppDelegate.swift */,
+				2E40EFE82F043CDE0016BCFE /* Main.storyboard */,
+				2E40EFEB2F043CDE0016BCFE /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		2E40EFF42F043CDE0016BCFE /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFF52F043CDE0016BCFE /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		2E40EFFE2F043CDE0016BCFE /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				2E40EFFF2F043CDE0016BCFE /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		2E40F01E2F043CDF0016BCFE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2E40F01F2F043CDF0016BCFE /* icon.png */,
+				2E40F0202F043CDF0016BCFE /* popup.js */,
+				2E40F0212F043CDF0016BCFE /* README_zh_CN.md */,
+				2E40F0222F043CDF0016BCFE /* LICENSE */,
+				2E40F0232F043CDF0016BCFE /* background.js */,
+				2E40F0242F043CDF0016BCFE /* README.md */,
+				2E40F0252F043CDF0016BCFE /* manifest.json */,
+				2E40F0262F043CDF0016BCFE /* lib */,
+				2E40F0272F043CDF0016BCFE /* options.html */,
+				2E40F0282F043CDF0016BCFE /* _locales */,
+				2E40F0292F043CDF0016BCFE /* content.js */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2E40EFD12F043CDE0016BCFE /* SiYuan (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E40F0142F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan (iOS)" */;
+			buildPhases = (
+				2E40EFCE2F043CDE0016BCFE /* Sources */,
+				2E40EFCF2F043CDE0016BCFE /* Frameworks */,
+				2E40EFD02F043CDE0016BCFE /* Resources */,
+				2E40F0132F043CDE0016BCFE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2E40EFF32F043CDE0016BCFE /* PBXTargetDependency */,
+			);
+			name = "SiYuan (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "SiYuan (iOS)";
+			productReference = 2E40EFD22F043CDE0016BCFE /* SiYuan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2E40EFE32F043CDE0016BCFE /* SiYuan (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E40F01B2F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan (macOS)" */;
+			buildPhases = (
+				2E40EFE02F043CDE0016BCFE /* Sources */,
+				2E40EFE12F043CDE0016BCFE /* Frameworks */,
+				2E40EFE22F043CDE0016BCFE /* Resources */,
+				2E40F01A2F043CDE0016BCFE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2E40EFFD2F043CDE0016BCFE /* PBXTargetDependency */,
+			);
+			name = "SiYuan (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "SiYuan (macOS)";
+			productReference = 2E40EFE42F043CDE0016BCFE /* SiYuan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2E40EFEF2F043CDE0016BCFE /* SiYuan Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E40F0102F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan Extension (iOS)" */;
+			buildPhases = (
+				2E40EFEC2F043CDE0016BCFE /* Sources */,
+				2E40EFED2F043CDE0016BCFE /* Frameworks */,
+				2E40EFEE2F043CDE0016BCFE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SiYuan Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "SiYuan Extension (iOS)";
+			productReference = 2E40EFF02F043CDE0016BCFE /* SiYuan Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		2E40EFF92F043CDE0016BCFE /* SiYuan Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E40F0172F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan Extension (macOS)" */;
+			buildPhases = (
+				2E40EFF62F043CDE0016BCFE /* Sources */,
+				2E40EFF72F043CDE0016BCFE /* Frameworks */,
+				2E40EFF82F043CDE0016BCFE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SiYuan Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "SiYuan Extension (macOS)";
+			productReference = 2E40EFFA2F043CDE0016BCFE /* SiYuan Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2E40EFBF2F043CDE0016BCFE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					2E40EFD12F043CDE0016BCFE = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					2E40EFE32F043CDE0016BCFE = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					2E40EFEF2F043CDE0016BCFE = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					2E40EFF92F043CDE0016BCFE = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 2E40EFC22F043CDE0016BCFE /* Build configuration list for PBXProject "SiYuan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2E40EFBE2F043CDE0016BCFE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E40EFD32F043CDE0016BCFE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2E40EFD12F043CDE0016BCFE /* SiYuan (iOS) */,
+				2E40EFE32F043CDE0016BCFE /* SiYuan (macOS) */,
+				2E40EFEF2F043CDE0016BCFE /* SiYuan Extension (iOS) */,
+				2E40EFF92F043CDE0016BCFE /* SiYuan Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2E40EFD02F043CDE0016BCFE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F0022F043CDE0016BCFE /* Icon.png in Resources */,
+				2E40EFDB2F043CDE0016BCFE /* LaunchScreen.storyboard in Resources */,
+				2E40F0002F043CDE0016BCFE /* Main.html in Resources */,
+				2E40F0062F043CDE0016BCFE /* Script.js in Resources */,
+				2E40F00A2F043CDE0016BCFE /* Assets.xcassets in Resources */,
+				2E40EFDE2F043CDE0016BCFE /* Main.storyboard in Resources */,
+				2E40F0042F043CDE0016BCFE /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFE22F043CDE0016BCFE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F0032F043CDE0016BCFE /* Icon.png in Resources */,
+				2E40F0052F043CDE0016BCFE /* Style.css in Resources */,
+				2E40EFEA2F043CDE0016BCFE /* Main.storyboard in Resources */,
+				2E40F0072F043CDE0016BCFE /* Script.js in Resources */,
+				2E40F00B2F043CDE0016BCFE /* Assets.xcassets in Resources */,
+				2E40F0012F043CDE0016BCFE /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFEE2F043CDE0016BCFE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F03A2F043CDF0016BCFE /* README.md in Resources */,
+				2E40F03F2F043CDF0016BCFE /* content.js in Resources */,
+				2E40F03B2F043CDF0016BCFE /* manifest.json in Resources */,
+				2E40F03C2F043CDF0016BCFE /* lib in Resources */,
+				2E40F0352F043CDF0016BCFE /* icon.png in Resources */,
+				2E40F0372F043CDF0016BCFE /* README_zh_CN.md in Resources */,
+				2E40F0382F043CDF0016BCFE /* LICENSE in Resources */,
+				2E40F0362F043CDF0016BCFE /* popup.js in Resources */,
+				2E40F0392F043CDF0016BCFE /* background.js in Resources */,
+				2E40F03E2F043CDF0016BCFE /* _locales in Resources */,
+				2E40F03D2F043CDF0016BCFE /* options.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFF82F043CDE0016BCFE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F02F2F043CDF0016BCFE /* README.md in Resources */,
+				2E40F0342F043CDF0016BCFE /* content.js in Resources */,
+				2E40F0302F043CDF0016BCFE /* manifest.json in Resources */,
+				2E40F0312F043CDF0016BCFE /* lib in Resources */,
+				2E40F02A2F043CDF0016BCFE /* icon.png in Resources */,
+				2E40F02C2F043CDF0016BCFE /* README_zh_CN.md in Resources */,
+				2E40F02D2F043CDF0016BCFE /* LICENSE in Resources */,
+				2E40F02B2F043CDF0016BCFE /* popup.js in Resources */,
+				2E40F02E2F043CDF0016BCFE /* background.js in Resources */,
+				2E40F0332F043CDF0016BCFE /* _locales in Resources */,
+				2E40F0322F043CDF0016BCFE /* options.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E40EFCE2F043CDE0016BCFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F0082F043CDE0016BCFE /* ViewController.swift in Sources */,
+				2E40EFD62F043CDE0016BCFE /* AppDelegate.swift in Sources */,
+				2E40EFD82F043CDE0016BCFE /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFE02F043CDE0016BCFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F0092F043CDE0016BCFE /* ViewController.swift in Sources */,
+				2E40EFE72F043CDE0016BCFE /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFEC2F043CDE0016BCFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F00C2F043CDE0016BCFE /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E40EFF62F043CDE0016BCFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E40F00D2F043CDE0016BCFE /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2E40EFF32F043CDE0016BCFE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E40EFEF2F043CDE0016BCFE /* SiYuan Extension (iOS) */;
+			targetProxy = 2E40EFF22F043CDE0016BCFE /* PBXContainerItemProxy */;
+		};
+		2E40EFFD2F043CDE0016BCFE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E40EFF92F043CDE0016BCFE /* SiYuan Extension (macOS) */;
+			targetProxy = 2E40EFFC2F043CDE0016BCFE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		2E40EFC52F043CDE0016BCFE /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2E40EFC62F043CDE0016BCFE /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		2E40EFD92F043CDE0016BCFE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2E40EFDA2F043CDE0016BCFE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		2E40EFDC2F043CDE0016BCFE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2E40EFDD2F043CDE0016BCFE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		2E40EFE82F043CDE0016BCFE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2E40EFE92F043CDE0016BCFE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2E40F00E2F043CDE0016BCFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2E40F00F2F043CDE0016BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		2E40F0112F043CDE0016BCFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SiYuan Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan.Extension;
+				PRODUCT_NAME = "SiYuan Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2E40F0122F043CDE0016BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SiYuan Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan.Extension;
+				PRODUCT_NAME = "SiYuan Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2E40F0152F043CDE0016BCFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SiYuan;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan;
+				PRODUCT_NAME = SiYuan;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2E40F0162F043CDE0016BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SiYuan;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan;
+				PRODUCT_NAME = SiYuan;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2E40F0182F043CDE0016BCFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SiYuan Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan.Extension;
+				PRODUCT_NAME = "SiYuan Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2E40F0192F043CDE0016BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SiYuan Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan.Extension;
+				PRODUCT_NAME = "SiYuan Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2E40F01C2F043CDE0016BCFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SiYuan;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan;
+				PRODUCT_NAME = SiYuan;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2E40F01D2F043CDE0016BCFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SiYuan;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.SiYuan;
+				PRODUCT_NAME = SiYuan;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E40EFC22F043CDE0016BCFE /* Build configuration list for PBXProject "SiYuan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E40F00E2F043CDE0016BCFE /* Debug */,
+				2E40F00F2F043CDE0016BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E40F0102F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E40F0112F043CDE0016BCFE /* Debug */,
+				2E40F0122F043CDE0016BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E40F0142F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E40F0152F043CDE0016BCFE /* Debug */,
+				2E40F0162F043CDE0016BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E40F0172F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E40F0182F043CDE0016BCFE /* Debug */,
+				2E40F0192F043CDE0016BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E40F01B2F043CDE0016BCFE /* Build configuration list for PBXNativeTarget "SiYuan (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E40F01C2F043CDE0016BCFE /* Debug */,
+				2E40F01D2F043CDE0016BCFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2E40EFBF2F043CDE0016BCFE /* Project object */;
+}
